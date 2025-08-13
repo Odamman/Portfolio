@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Azizjon — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- Typed.js and AOS will be loaded at the end -->
+
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body class="dark-mode">
+
+    <div class="container">
+        <nav class="nav" data-aos="fade-down">
+            <div class="nav-inner">
+                <div class="brand">
+                    <div class="logo">AI</div>
+                    <div>
+                        <h1>Azizjon Istamov</h1>
+                        <div style="font-size:12px;color:var(--muted)">Web Dasturchi & Dizayner</div>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#work">Mening ishlarim</a>
+                    <a href="#experience">Tajribam</a>
+                    <a href="#skills">Ko'nikmalarim</a>
+                    <a href="#contact" class="cta">Men bilan bog'lanish</a>
+                    <!-- Light Mode Toggle Button -->
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark mode">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="feather feather-sun">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <header class="hero" id="home" data-aos="zoom-in">
+            <!-- Chap tomonda VS Code logosi -->
+            <img src="./Visual_Studio_Code_1.35_icon.svg" alt="VS Code Logo" class="vscode-logo left"
+                data-aos="fade-right">
+
+            <!-- O‘ng tomonda VS Code logosi -->
+            <img src="./Visual_Studio_Code_1.35_icon.svg" alt="VS Code Logo" class="vscode-logo right"
+                data-aos="fade-left">
+
+            <div class="profile-wrap" aria-hidden="false">
+                <div class="profile">
+                    <!-- Replace 'profile.jpg' with your actual picture -->
+                    <img src="./unnamed.jpg" alt="Azizjon profile picture">
+                </div>
+            </div>
+            <div class="greeting">Salom — men</div>
+            <div class="name">Azizjon <span class="typer" id="typed"></span></div>
+            <p style="max-width:720px;color:var(--muted);margin-top:12px">Men zamonaviy va yoqimli veb-tajribalarni
+                yarataman — sof interfeys, puxta o‘ylangan foydalanuvchi tajribasi va tez ishlaydigan old tomon kodi.
+                So‘nggi ishlarim va tajribamni ko‘rish uchun pastga siljiting.</p>
+        </header>
+
+        <!-- My Work -->
+        <section id="work" data-aos="fade-up">
+            <h2>Mening ishlarim</h2>
+            <div class="card-grid" style="margin-top:18px">
+
+                <article class="work-card" data-aos="flip-left" data-aos-duration="800">
+                    <div class="thumb">
+                        <img src="./best-coding-language-for-games.jpg" alt="Project 1"
+                            style="width:100%;height:100%;object-fit:cover">
+                    </div>
+                    <h3> FastFood-Express</h3>
+                    <p>🍔 FastFood Express — Ochlikka Eng Tez Javob! 🚀 Och qoldingizmi? Endi uzoq kutish shart emas!
+                        FastFood Express sizga issiq-issiq burgerlar, qarsildoq fri va mazali ichimliklarni rekord
+                        tezlikda yetkazib beradi.</p>
+                    <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span
+                            class="tag">JS</span></div>
+                    <div class="btn-row">
+                        <a class="btn" href="https://odamman.github.io/FastFood-Express/" target="_blank"
+                            rel="noopener">Saytga O'tish</a>
+                        <!-- <a class="btn secondary" href="#">Preview</a> -->
+                    </div>
+                </article>
+
+                <article class="work-card" data-aos="flip-up" data-aos-duration="900">
+                    <div class="thumb">
+                        <img src="./best-coding-language-for-games.jpg" alt="Project 2"
+                            style="width:100%;height:100%;object-fit:cover">
+                    </div>
+                    <h3>Do'kon.uz</h3>
+                    <p>🛒 Do‘kon.uz — Hammasi Bir Joyda! ✨ Uyda, ishda yoki yo‘lda bo‘ling, Do‘kon.uz sizga kerakli
+                        mahsulotlarni bir necha bosishda topish va buyurtma qilish imkonini beradi</p>
+                    <div class="tags"><span class="tag">React</span><span class="tag">Tailwind</span></div>
+                    <div class="btn-row">
+                        <a class="btn" href="https://odamman.github.io/.../" target="_blank" rel="noopener">Saytga
+                            O'tish</a>
+                        <!-- <a class="btn secondary" href="#">Case Study</a> -->
+                    </div>
+                </article>
+
+                <article class="work-card" data-aos="flip-right" data-aos-duration="1000">
+                    <div class="thumb">
+                        <img src="./best-coding-language-for-games.jpg" alt="Project 3"
+                            style="width:100%;height:100%;object-fit:cover">
+                    </div>
+                    <h3>Porsche 911</h3>
+                    <p>🏎 Porsche — Tezlik va Hashamat Timsoli ✨ Porsche — bu oddiy avtomobil emas, bu hayot tarzi.
+                        Kuchli dvigatel, mukammal boshqaruv va zamonaviy dizayn sizni yo‘llarda ajralmas etadi.</p>
+                    <div class="tags"><span class="tag">Performance</span><span class="tag">SEO</span></div>
+                    <div class="btn-row">
+                        <a class="btn" href="https://odamman.github.io/Porsche/" target="_blank" rel="noopener">Saytga
+                            O'tish</a>
+                        <!-- <a class="btn secondary" href="#">Live</a> -->
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" data-aos="fade-up">
+            <h2>Mening Tajribam</h2>
+            <div class="experience-list" style="margin-top:12px">
+                <div class="exp-item" data-aos="fade-right">
+                    <strong>Front‑end Developer — Company A</strong>
+                    <div style="color:var(--muted);font-size:13px">2025 — Taqdim qilmoq</div>
+                    <p style="margin-top:8px;color:var(--muted)">Bir nechta ishlab chiqarish veb-saytlarini yaratdi,
+                        unumdorlik va qulaylikni oshirdi, dizaynerlar bilan hamkorlik qildi.</p>
+                </div>
+
+                <div class="exp-item" data-aos="fade-right" data-aos-delay="100">
+                    <strong>UI/UX Intern — Studio B</strong>
+                    <div style="color:var(--muted);font-size:13px">2024 — 2025</div>
+                    <p style="margin-top:8px;color:var(--muted)">Tizimlarni loyihalash, prototiplash va
+                        foydalanuvchilarni sinovdan o‘tkazish sessiyalari ustida ishlagan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" data-aos="fade-up">
+            <h2>Mening ko'nikmalarim</h2>
+            <div class="skills" style="margin-top:12px">
+                <span class="skill" data-aos="zoom-in" data-aos-delay="50">HTML & CSS</span>
+                <span class="skill" data-aos="zoom-in" data-aos-delay="100">JavaScript</span>
+                <span class="skill" data-aos="zoom-in" data-aos-delay="150">React</span>
+                <span class="skill" data-aos="zoom-in" data-aos-delay="200">Responsive Design</span>
+                <span class="skill" data-aos="zoom-in" data-aos-delay="250">Performance</span>
+                <span class="skill" data-aos="zoom-in" data-aos-delay="300">A11y</span>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" data-aos="fade-up">
+            <h2>Men bilan bog'laning</h2>
+            <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;align-items:flex-start">
+                <form style="flex:1;min-width:260px;max-width:640px" action="#" onsubmit="return false;"
+                    data-aos="fade-right">
+                    <div style="display:flex;gap:12px;margin-bottom:10px">
+                        <input type="text" placeholder="Your name" required
+                            style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit">
+                        <input type="email" placeholder="Your email" required
+                            style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit">
+                    </div>
+                    <textarea placeholder="Message" rows="6"
+                        style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit"></textarea>
+                    <div style="margin-top:12px">
+                        <button class="btn"
+                            style="background:linear-gradient(90deg,var(--accent),var(--accent-2));border:none;color:#021018;padding:12px 18px;border-radius:12px">Send
+                            Message</button>
+                    </div>
+                </form>
+
+                <aside style="min-width:260px;color:var(--muted)" data-aos="fade-left">
+                    <h3>Keling, gaplashaylik</h3>
+                    <p style="margin-top:8px">Email: <a href="mailto:azizjonistamov27@gmail.com"
+                            style="color:var(--accent)">azizjonistamov27@gmail.com</a></p>
+                    <p>Location: Navoiy, Uzbekistan</p>
+
+                    <div style="margin-top:12px">
+                        <strong>Mavjudlik</strong>
+                        <p style="margin:6px 0;color:var(--muted)">Frilans va to‘liq vaqtli rollar uchun ochiq</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer data-aos="fade-up">
+            <div class="footer-grid">
+                <div>
+                    <div class="brand-big">
+                        <div class="logo" style="width:60px;height:60px;border-radius:14px">AI</div>
+                        <div>
+                            <strong style="font-size:18px">Azizjon Istamov</strong>
+                            <div style="color:var(--muted);font-size:13px">Web Dasturchi & Dizayner</div>
+                        </div>
+                    </div>
+
+                    <p style="color:var(--muted);margin-top:12px;max-width:420px">Men tafsilotlarga, qulaylikka va
+                        zamonaviy estetikaga e’tibor qaratgan holda chiroyli, tezkor veb-saytlar yarataman. Birgalikda
+                        ishlashga qiziqasizmi?</p>
+
+                    <div style="margin-top:12px" class="socials">
+                        <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.43.36a9.05 9.05 0 0 1-2.88 1.1A4.52 4.52 0 0 0 11.08 4.16 12.84 12.84 0 0 1 1.64 2.15 4.48 4.48 0 0 0 2.9 8.64 4.42 4.42 0 0 1 .9 8.3v.06a4.51 4.51 0 0 0 3.63 4.42 4.52 4.52 0 0 1-2.03.08 4.52 4.52 0 0 0 4.22 3.14A9.07 9.07 0 0 1 1 19.54a12.8 12.8 0 0 0 6.92 2.02c8.3 0 12.85-6.9 12.85-12.86v-.59A9.18 9.18 0 0 0 23 3z"
+                                    fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.7-.3-5.6-1.4-5.6-6 0-1.3.5-2.4 1.2-3.3-.2-.3-.5-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.3 3 .1 3.3.8.9 1.2 2 1.2 3.3 0 4.6-2.9 5.7-5.6 6 .4.3.8 1 .8 2v3c0 .4.2.7.8.6A12 12 0 0 0 12 .5z"
+                                    fill="currentColor" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Contact</h3>
+                    <p style="color:var(--muted)">Email: <a href="mailto:azizjonistamov27@gmail.com"
+                            style="color:var(--accent)">azizjonistamov27@gmail.com</a></p>
+                    <p style="color:var(--muted)">Phone: +998 XX XXX XXXX</p>
+
+                    <div style="margin-top:14px">
+                        <strong>Newsletter</strong>
+                        <div style="margin-top:8px;display:flex;gap:8px">
+                            <input placeholder="Your email"
+                                style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit">
+                            <button class="btn">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div style="color:var(--muted)">© <span id="year"></span> Azizjon Istamov. Barcha huquqlar himoyalangan.
+                </div>
+                <div style="color:var(--muted)">Built with ❤️ — Modern UI • AOS • Typed.js</div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        // AOS init
+        AOS.init({
+            duration: 900,
+            easing: 'ease-out-quart',
+            once: true,
+            mirror: false
+        });
+
+        // Typed.js for the hero
+        const typed = new Typed('#typed', {
+            strings: ["Web Dasturchi.", "Dizayner.", "Ijodkor."],
+            typeSpeed: 65,
+            backSpeed: 45,
+            backDelay: 1600,
+            loop: true
+        });
+
+        // Footer year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Optional: make detail buttons open the user's external website in a new tab (already done via href). If you want SPA-style navigation, replace hrefs dynamically.
+
+    </script>
+<script>
+        // ... mavjud skriptlar ...
+
+    // YANGI kod
+    const themeToggle = document.getElementById('theme-toggle');
+    const body = document.body;
+    const sunIcon = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-sun">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+    `;
+    const moonIcon = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-moon">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    `;
+
+    // Funksiya
+    const setInitialTheme = () => {
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme === 'light-mode') {
+            body.classList.add('light-mode');
+            themeToggle.innerHTML = moonIcon;
+        } else {
+            themeToggle.innerHTML = sunIcon;
+        }
+    };
+    
+    setInitialTheme();
+
+    // Tugmani bosilganda klassni almashtirish
+    themeToggle.addEventListener('click', () => {
+        body.classList.toggle('light-mode');
+        if (body.classList.contains('light-mode')) {
+            localStorage.setItem('theme', 'light-mode');
+            themeToggle.innerHTML = moonIcon;
+        } else {
+            localStorage.setItem('theme', 'dark-mode');
+            themeToggle.innerHTML = sunIcon;
+        }
+    });
+</script>
+</body>
+
+</html>

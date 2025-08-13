@@ -1,0 +1,329 @@
+    :root{
+      --bg: #061724; /* deep navy */
+      --card: rgba(255,255,255,0.04);
+      --glass: rgba(255,255,255,0.06);
+      --accent: #00d4ff; /* bright cyan */
+      --accent-2: #ff6b6b; /* coral */
+      --muted: #9fb4c8;
+      --glass-border: rgba(255,255,255,0.08);
+      --radius: 18px;
+      --max-width: 1100px;
+    }
+    .light-mode {
+  --bg: #f5f8ff; /* yorug' fon */
+  --card: #ffffff; /* oq fon */
+  --glass: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0,0,0,0.1);
+  --accent: #2e86de; /* ko'k */
+  --accent-2: #ff4757; /* qizil */
+  --muted: #5e6c84; /* to'q kulrang */
+  color: #1a2a40;
+}
+
+/* Tugma uchun style */
+.theme-toggle {
+    background: var(--card);
+    border: 1px solid var(--glass-border);
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+/* Light mode da tugma rangi */
+.light-mode .theme-toggle {
+    background: var(--card);
+    border-color: var(--glass-border);
+    color: var(--muted);
+}
+.light-mode .theme-toggle:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+
+/* Dark mode uchun fon gradyentini o'zgartirish */
+body.light-mode {
+  background: var(--bg);
+}
+
+/* Elementlar uchun fonlarni moslashtirish */
+.light-mode .nav-inner, 
+.light-mode .work-card,
+.light-mode footer,
+.light-mode .socials a,
+.light-mode .exp-item,
+.light-mode .tag,
+.light-mode input,
+.light-mode textarea {
+  background: var(--card);
+  border: 1px solid var(--glass-border);
+}
+
+/* Saytdagi matn va boshqa elementlarning rangini moslashtirish */
+.light-mode .brand h1,
+.light-mode .brand div,
+.light-mode h2,
+.light-mode h3,
+.light-mode strong {
+    color: var(--muted);
+}
+
+.light-mode a {
+    color: var(--accent);
+}
+
+.light-mode .btn {
+    border: 1px solid var(--glass-border);
+    color: var(--accent);
+}
+
+.light-mode .btn.secondary {
+    background: var(--card);
+    color: var(--muted);
+}
+
+.light-mode .btn-row a.btn:hover {
+  background: var(--accent);
+  color: var(--card);
+}
+
+/* Barcha havolalar uchun ranglarni moslashtirish */
+.light-mode .nav-links a, .light-mode .nav-links a:hover {
+    color: var(--muted);
+}
+
+.light-mode .nav-links a.cta {
+    background: linear-gradient(90deg,var(--accent),var(--accent-2));
+    color: var(--card); /* Oq yoki yorug' fon uchun to'qroq rang */
+}
+
+/* Kirish maydonlari uchun style */
+.light-mode input,
+.light-mode textarea {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    color: #333;
+}
+.light-mode input::placeholder,
+.light-mode textarea::placeholder {
+    color: #a0a0a0;
+}
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(0,212,255,0.06), transparent),
+                  linear-gradient(180deg, rgba(6,23,36,0.95), rgba(4,10,18,0.98));
+      color: #e6f1ff;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding-bottom:80px;
+    }
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+
+    /* NAV */
+    .nav{
+      position:sticky;top:12px;z-index:50;backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .nav-inner{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid var(--glass-border);
+      border-radius:20px;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;
+      gap:16px
+    }
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand .logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700}
+    .brand h1{font-size:16px;margin:0}
+
+    .nav-links{display:flex;gap:12px;align-items:center}
+    .nav-links a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    .nav-links a.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#021018}
+    .nav-links a:hover{color:#fff}
+
+    /* HERO */
+    .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:64px 16px}
+    .profile-wrap{width:220px;height:220px;border-radius:50%;padding:6px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .profile{width:100%;height:100%;border-radius:50%;overflow:hidden;display:block;border:8px solid rgba(255,255,255,0.03);}
+    .profile img{width:100%;height:100%;object-fit:cover;display:block}
+    .greeting{margin-top:18px;font-size:22px;color:var(--muted)}
+    .name{font-size:34px;margin-top:8px;letter-spacing:0.6px}
+    .typer {color:var(--accent);font-weight:700}
+
+    /* SECTIONS */
+    section{margin:48px 0;padding:18px;border-radius:16px}
+    .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+
+    /* Work Cards - unique style */
+    .work-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--glass-border);padding:18px;border-radius:16px;overflow:hidden;position:relative;transition:transform .35s ease, box-shadow .35s ease}
+    .work-card:hover{transform:translateY(-10px);box-shadow:0 18px 40px rgba(0,0,0,0.6)}
+    .work-card .thumb{height:160px;border-radius:12px;overflow:hidden;margin-bottom:12px}
+    .work-card .meta{display:flex;justify-content:space-between;align-items:center}
+    .work-card h3{margin:0 0 8px 0}
+    .work-card p{margin:0;color:var(--muted);font-size:14px}
+    .work-card .tags{display:flex;gap:8px;margin-top:12px}
+    .tag{font-size:12px;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.02)}
+    .btn-row{display:flex;gap:10px;margin-top:14px}
+    .btn{padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--accent);cursor:pointer;text-decoration:none;font-weight:700}
+    .btn.secondary{background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    /* Experience & Skills */
+    .experience-list{display:flex;flex-direction:column;gap:12px}
+    .exp-item{padding:12px;border-radius:12px;background:var(--card);border:1px solid rgba(255,255,255,0.02)}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{padding:8px 12px;border-radius:10px;background:linear-gradient(90deg, rgba(0,212,255,0.06), rgba(255,107,107,0.03));font-weight:600}
+
+    /* FOOTER */
+    footer{margin-top:36px;padding:28px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--glass-border)}
+    .footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+    .brand-big{display:flex;gap:12px;align-items:center}
+    .socials{display:flex;gap:12px}
+    .socials a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);text-decoration:none;color:var(--muted)}
+    .footer-bottom{margin-top:18px;border-top:1px dashed rgba(255,255,255,0.03);padding-top:14px;display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:960px){.card-grid{grid-template-columns:repeat(2,1fr)} .container{padding:18px}}
+    @media (max-width:680px){.card-grid{grid-template-columns:1fr} .nav-inner{flex-direction:column;align-items:stretch} .footer-grid{grid-template-columns:1fr} .hero{padding:40px 8px}}
+
+    .vscode-logo {
+  width: 125px;
+  height: 125px;
+  position: absolute;
+  animation: float 3s ease-in-out infinite;
+  z-index: 1;
+
+ 
+  object-fit: cover;
+  background: none;
+  mix-blend-mode: multiply; /* yoki 'screen' agar oq fon bo‘lsa */
+
+
+}
+
+.vscode-logo.left {
+  left: -15%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.vscode-logo.right {
+  right: -15%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@keyframes float {
+  0% { transform: translateY(-50%) translateX(0); }
+  50% { transform: translateY(-65%) translateX(20px); }
+  100% { transform: translateY(-50%) translateX(0); }
+}
+
+/* Responsiv dizayn */
+@media (max-width: 768px) {
+  .vscode-logo.left, .vscode-logo.right {
+    position: static;
+    display: block;
+    margin: 10px auto;
+  }
+}
+
+
+/* Umumiy mobil moslashuv */
+@media (max-width: 768px) {
+  
+  /* Body padding kamayadi */
+  body {
+    padding: 0 10px;
+  }
+
+  /* Hero bo‘limi */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 0;
+  }
+  .hero img {
+    width: 90%;
+    max-width: 300px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+
+  /* Ishlar bo‘limi (kartochkalar bir ustunda) */
+  .work-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .work-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Tajriba va ko‘nikmalar bo‘limi */
+  .experience, .skills {
+    padding: 20px 10px;
+  }
+  .skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  /* Navbar (mobil uchun burger menyu) */
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+  }
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    display: none; /* burger bosilganda ochiladi */
+  }
+  .navbar.active ul {
+    display: flex;
+  }
+  .navbar-toggle {
+    display: block;
+    cursor: pointer;
+    font-size: 1.5rem;
+  }
+
+  /* Tugmalar yiriklashadi */
+  button, .btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
+
+/* Juda kichik ekran (telefon ≤ 480px) */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+  .hero p {
+    font-size: 0.95rem;
+  }
+  .skills-list {
+    grid-template-columns: 1fr; /* faqat 1 ustun */
+  }
+}
